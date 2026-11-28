@@ -4,6 +4,8 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
+[![Listed on Awesome NSGo](https://awesomensgo.dev/badge.svg)](https://awesomensgo.dev/apps/remote-go)
+
 Remote Go is a remote desktop prototype written in Go. To connect, enter the device code and verification code shown on the computer you want to control. Both endpoints embed [tailcat](https://github.com/tailscale/tailcat), which provides Tailscale's WireGuard transport, NAT traversal, and DERP relays without its control plane. You can use the public relays without creating an account or running a server.
 
 ```text
