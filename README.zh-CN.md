@@ -4,6 +4,8 @@
 
 [English](README.md) · **简体中文**
 
+[![Listed on Awesome NSGo](https://awesomensgo.dev/badge.svg)](https://awesomensgo.dev/apps/remote-go)
+
 一个用 Go 写的、类似 UU 远程的远程桌面原型。**没有任何服务器，也不需要注册账号**：两端都内嵌 [tailcat](https://github.com/tailscale/tailcat)。tailcat 是 Tailscale 的数据面（WireGuard、magicsock NAT 打洞、DERP 中继），去掉了控制面，所以不需要登录。连接只靠 UU 远程那样的「设备代码 + 验证码」。
 
 ```
